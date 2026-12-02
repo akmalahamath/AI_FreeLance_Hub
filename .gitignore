@@ -1,0 +1,16 @@
+# Local database credentials override (never commit real passwords)
+config/config.local.php
+.env
+
+# Uploaded user files (keep directory placeholders)
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+uploads/projects/*
+!uploads/projects/.gitkeep
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
