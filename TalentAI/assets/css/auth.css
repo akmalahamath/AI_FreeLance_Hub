@@ -1,0 +1,202 @@
+/* Login and registration page layout – Bordo, Emerald Green & Cream Theme */
+
+.auth-wrapper {
+    background:
+        radial-gradient(circle at 18% 22%, rgba(108, 21, 30, 0.36) 0%, transparent 45%),
+        linear-gradient(140deg, #061D1B 0%, #0F3D3A 58%, #341016 100%);
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 20px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 980px;
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    background: var(--white);
+    border: 1px solid rgba(245, 218, 191, 0.25);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.auth-container-single {
+    max-width: 540px;
+    grid-template-columns: 1fr;
+}
+
+.auth-aside {
+    background: linear-gradient(155deg, #0F3D3A 0%, #092725 50%, #5B1119 100%);
+    color: #FFFDF9;
+    padding: 40px 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.auth-aside-minimal {
+    justify-content: center;
+    gap: 24px;
+}
+
+.auth-aside h2 {
+    font-size: 1.7rem;
+    line-height: 1.25;
+    margin-bottom: 14px;
+    color: var(--cream-400);
+}
+
+.auth-aside p {
+    color: #E2DDD6;
+    font-size: 0.94rem;
+    margin-bottom: 24px;
+}
+
+.auth-feature-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: #F4EAE0;
+}
+
+.auth-feature-list li::before {
+    content: "✓ ";
+    color: var(--cream-400);
+    font-weight: 700;
+    margin-right: 6px;
+}
+
+.demo-box {
+    margin-top: 28px;
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: rgba(245, 218, 191, 0.1);
+    border: 1px solid rgba(245, 218, 191, 0.28);
+    font-size: 0.82rem;
+    color: #F4EAE0;
+}
+
+.demo-box strong {
+    display: block;
+    color: var(--cream-400);
+    margin-bottom: 6px;
+}
+
+.demo-quick-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.demo-fill-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: rgba(245, 218, 191, 0.14);
+    color: var(--cream-400);
+    border: 1px solid rgba(245, 218, 191, 0.35);
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.demo-fill-btn:hover {
+    background: var(--bordo-700);
+    color: var(--white);
+    border-color: var(--cream-400);
+}
+
+.auth-main {
+    padding: 38px 36px;
+    background: #FFFDF9;
+}
+
+.auth-main h1 {
+    font-size: 1.65rem;
+    color: var(--green-900);
+    margin-bottom: 6px;
+}
+
+.auth-sub {
+    color: var(--slate-500);
+    font-size: 0.92rem;
+    margin-bottom: 22px;
+}
+
+.role-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.role-tabs.two-cols {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.role-tab {
+    padding: 10px 12px;
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius-sm);
+    background: var(--cream-50);
+    color: var(--slate-600);
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.16s ease;
+}
+
+.role-tab.active {
+    background: var(--bordo-50);
+    border-color: var(--bordo-700);
+    color: var(--bordo-700);
+}
+
+.auth-footer-link {
+    margin-top: 18px;
+    font-size: 0.9rem;
+    text-align: center;
+    color: var(--slate-600);
+}
+
+.sample-login-inline {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--slate-200);
+    text-align: center;
+}
+
+.sample-login-label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--slate-500);
+    margin-bottom: 8px;
+}
+
+.sample-login-inline .demo-quick-btns {
+    justify-content: center;
+    margin-top: 0;
+    gap: 8px;
+}
+
+.sample-login-inline .demo-fill-btn {
+    background: var(--cream-50);
+    color: var(--green-900);
+    border: 1px solid var(--slate-200);
+}
+
+.sample-login-inline .demo-fill-btn:hover {
+    background: var(--bordo-700);
+    color: var(--white);
+    border-color: var(--bordo-700);
+}

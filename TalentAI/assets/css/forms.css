@@ -1,0 +1,131 @@
+/* Form inputs, chip selectors, and filter bar styles – Bordo, Green & Cream Theme */
+
+.form-card {
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    box-shadow: var(--shadow-sm);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--green-800);
+}
+
+.form-label .required {
+    color: var(--bordo-700);
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 0.94rem;
+    font-family: inherit;
+    color: var(--green-900);
+    background: var(--white);
+    border: 1px solid #DFCEBC;
+    border-radius: var(--radius-sm);
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--green-800);
+    box-shadow: 0 0 0 3px rgba(15, 61, 58, 0.16);
+}
+
+textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-hint {
+    font-size: 0.8rem;
+    color: var(--slate-500);
+}
+
+.field-error {
+    font-size: 0.8rem;
+    color: var(--danger);
+    font-weight: 500;
+    min-height: 16px;
+}
+
+.form-control.is-invalid {
+    border-color: var(--danger);
+}
+
+/* Checkbox Chip Grid for Skills & Services */
+.chip-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+}
+
+.chip-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius-sm);
+    background: var(--cream-50);
+    cursor: pointer;
+    font-size: 0.88rem;
+    transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.chip-option:hover {
+    border-color: var(--bordo-700);
+    background: var(--bordo-50);
+}
+
+.chip-option input[type="checkbox"] {
+    accent-color: var(--bordo-700);
+    width: 16px;
+    height: 16px;
+}
+
+/* Search & Filter Toolbar */
+.filter-bar {
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius-md);
+    padding: 18px;
+    margin-bottom: 26px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+    box-shadow: var(--shadow-sm);
+}
+
+.filter-bar .form-group {
+    margin-bottom: 0;
+}
+
+.inline-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}

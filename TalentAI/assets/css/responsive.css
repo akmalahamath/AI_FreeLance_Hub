@@ -1,0 +1,113 @@
+/* Responsive layout adjustments for tablet and mobile */
+
+@media (max-width: 1024px) {
+    .hero-grid,
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-4,
+    .kpi-grid,
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-3,
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .filter-bar {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .dashboard-sidebar {
+        width: 225px;
+    }
+
+    .dashboard-main,
+    body.dashboard-body .site-footer {
+        margin-left: 225px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-toggle {
+        display: flex;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: var(--green-900);
+        border-bottom: 1px solid rgba(245, 218, 191, 0.22);
+        padding: 18px 24px 24px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin: 0;
+    }
+
+    .nav-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .grid-2,
+    .grid-3,
+    .grid-4,
+    .kpi-grid,
+    .stats-grid,
+    .form-grid,
+    .filter-bar,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-shell {
+        flex-direction: column;
+    }
+
+    .sidebar-mobile-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .dashboard-sidebar {
+        display: none;
+        position: static;
+        top: auto;
+        left: auto;
+        bottom: auto;
+        width: 100%;
+        height: auto;
+        overflow-y: visible;
+    }
+
+    .dashboard-sidebar.open {
+        display: block;
+    }
+
+    .dashboard-main {
+        margin-left: 0;
+        padding: 20px 16px;
+    }
+
+    body.dashboard-body .site-footer {
+        margin-left: 0;
+    }
+}
